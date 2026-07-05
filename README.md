@@ -78,26 +78,6 @@ task-manager/
 - Python 3.10+
 - Internet connection (for the React/Babel CDN scripts and Google Fonts)
 
-### Installation & Run
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/RijanBhattarai/taskline.git
-cd taskline
-
-# 2. Install Flask
-pip install -r requirements.txt
-
-# 3. Run the Flask server (it also serves the React frontend)
-python backend/app.py
-
-# 4. Open in browser
-# http://127.0.0.1:5000
-```
-
-The database is created automatically with 8 sample tasks on first run.
-
----
 
 ## API Reference
 
