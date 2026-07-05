@@ -67,7 +67,6 @@ task-manager/
 │   ├── app.js              All React components (JSX, compiled in-browser)
 │   └── style.css           Full ledger-themed stylesheet
 │
-├── requirements.txt        Python dependencies
 └── README.md                This file
 ```
 
